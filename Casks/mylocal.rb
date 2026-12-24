@@ -1,8 +1,8 @@
 # version·sha256은 Release를 게시하면 .github/workflows/update-casks.yml이 고친다.
 # 첫 Release를 게시하기 전의 sha256은 자리 표시용이다
 cask "mylocal" do
-  version "0.8.0"
-  sha256 "d30f125ea4b5316115f63428c14d9c7a428c84259687ccce50f103aabcc032a1"
+  version "0.8.1"
+  sha256 "cceb368611e86a39f3f50b596e4c32a1391c350ee9e51f34431c2f235e4c1012"
 
   url "https://github.com/my-locals/homebrew-mylocal/releases/download/app-v#{version}/MyLocal.dmg"
   name "MyLocal"
